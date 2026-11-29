@@ -1,0 +1,9 @@
+From: LinkedIn <alerts@linkedin.com>
+Subject: Synthetic LinkedIn job digest
+Message-ID: <linkedin-demo@example.com>
+Content-Type: text/html; charset=UTF-8
+
+<p><a href="https://www.linkedin.com/jobs/view/1001?trk=weekly">.NET Developer</a></p>
+<p><a href="https://www.linkedin.com/jobs/view/1002">Software Engineer</a></p>
+<a href="https://www.linkedin.com/jobs/view/1001">View job</a>
+<a href="https://www.linkedin.com/jobs/search/">See all jobs</a>

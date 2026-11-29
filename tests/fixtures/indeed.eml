@@ -1,0 +1,7 @@
+From: Indeed <alerts@indeed.com>
+Subject: Synthetic Indeed job alert
+Message-ID: <indeed-demo@example.com>
+Content-Type: text/html; charset=UTF-8
+
+<a href="https://www.indeed.com/viewjob?jk=abc123&amp;utm_medium=email"> Backend Developer </a>
+<a href="https://indeed.com.example.org/viewjob?jk=def456">Untrusted host</a>
